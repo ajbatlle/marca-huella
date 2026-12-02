@@ -4,11 +4,11 @@
 
 > "Gracias al aporte de empresas, desarrollamos iniciativas de infraestructura y equipamiento, permitiendo que los municipios accedan a financiamiento público para ejecutar obras de alto impacto social."
 
-El caso de estudio (`caso-de-estudio/index.html`) es la biblia de la marca: ahí está todo lo nuevo, y de ahí nacen los productos y el skill. Lo que haya en `templates/` y `slides/` es anterior y queda de archivo.
+El caso de estudio (`caso-de-estudio/index.html`) es la biblia de la marca: ahí está todo lo nuevo, y de ahí nacen los productos y el skill.
 
 Este sistema es la fuente de reglas de todos los productos de comunicación. Cada producto (PPT institucional, boletín, web, brochure, dípticos, posts, documentos) hereda de aquí. Si una regla falta o choca con una pieza, se corrige primero el sistema y después la pieza.
 
-Última revisión: 20 de octubre de 2026, a partir de la auditoría del sistema.
+Última revisión: 2 de diciembre de 2026, con las piezas de noviembre y diciembre.
 
 ---
 
@@ -26,12 +26,16 @@ Cada producto tiene su plantilla y una periodicidad de revisión. En cada revisi
 | --- | --- | --- |
 | PPT institucional (español, después inglés) | Trimestral | Caso de estudio, capítulo Presentaciones (grilla y láminas modelo) |
 | Boletín | Trimestral y anual | — |
-| Web | Trimestral, junto con la PPT | `templates/website` |
+| Web | Trimestral, junto con la PPT | — |
 | Brochure y dípticos | Semestral | — |
 | Mapas | Semestral o cuando entra una comuna | — |
 | Carpeta, pendón y manual de identidad | Anual | — |
-| Posts de redes | Según grilla mensual | `posts/` |
-| Afiches de seminario | Por evento | `templates/afiche-evento` |
+| Posts, carruseles e historias de redes | Según grilla mensual | Ver "Piezas de redes y documentos" |
+| Convocatorias de cargo ("Buscamos…") | Por convocatoria | `2026\12_DICIEMBRE\Post Encargado DT Zona Norte` (mesh y trama) |
+| Fichas y propuestas en carta | Por documento | `2026\12_DICIEMBRE\Propuesta Localab` y `Ficha Podcast` |
+| Afiches de seminario | Por evento | — |
+| Comunicación interna (saludo de cumpleaños, nuevos ingresos, credenciales) | Por persona | `Proyectos\cumpleanos`, `nuevo-ingreso` y `credenciales` |
+| Invitación con mapa de recorrido | Por evento | `2026\11_NOVIEMBRE\Invitación IP3 Punitaqui` |
 | Firma de correo | Cuando hay cambios | `templates/firma` |
 | Documentos formales (invitaciones, cartas, convenios) | Por documento | `guidelines/brand-documents.card.html` |
 | Pliego de firmas (inauguraciones, convenios) | Por proyecto | `templates/pliego-firmas` (formato fijado en el .ai de Arica, 2026-11-17; se genera, no se rediseña) |
@@ -45,7 +49,6 @@ Las versiones vigentes de cada producto viven en Drive, en `1. Diseño FHL › 0
 - **Español de Chile.** Presentaciones internacionales bilingües: español primero, inglés debajo.
 - **Tono:** institucional pero cercano; seguro y basado en datos, nunca frío ni burocrático.
 - **Persona:** tercera persona para la marca ("En Huella Local trabajamos…"); tuteo para el público ("Revisa nuestras propuestas, danos tu opinión").
-- **Capitalización normal siempre.** Nada de mayúsculas sostenidas en títulos, etiquetas, botones ni lemas. Solo siglas (FHL, ODS, APR) van en mayúsculas.
 - **Negrita** en la frase clave de cada párrafo, para guiar la lectura.
 - **Sin emoji.** Exclamaciones solo en redes, nunca en presentaciones formales.
 - **Cifras en formato chileno:** punto de miles y coma decimal (1.350; 153,4). Siempre con contexto ("25 veces el aporte privado").
@@ -72,7 +75,6 @@ Las versiones vigentes de cada producto viven en Drive, en `1. Diseño FHL › 0
 - Sobre azul (fondo plano o foto con velo azul) los textos, cifras y líneas van en blanco. El naranja como texto o línea va sobre blanco o gris claro; sobre azul solo como bloque (barra de realce, cuadro de compañía).
 - Los degradés sobre foto son azules (azul de opaco a transparente). Nunca en gris ni en carbón.
 - Si un color no da contraste, se cambia el tamaño o el fondo, nunca el color.
-- Los degradés, cuando se usen, van solo entre colores de la paleta. Para portadas y cierres se prefiere el color plano con grano o el mesh.
 - La escala de grises de `tokens/colors.css` es para bordes, líneas y textos secundarios, no para fondos.
 
 ---
@@ -94,11 +96,10 @@ Tres versiones; en pantalla va siempre a color o en blanco.
   - **300 light** solo en titulares y frases grandes, mezclado con semibold. Nunca en texto corrido.
   - **800 extrabold y 900 black están prohibidos.** El token `--font-black` queda limitado a 700.
 - **Siempre Montserrat, sin excepciones** (decidido el 2026-11-19; se quitó la excepción de Roboto Serif en afiches).
-- **Jerarquía con peso, tamaño o color.** Nunca con mayúsculas ni con interletraje abierto.
+- **Capitalización normal siempre.** Nada de mayúsculas sostenidas en títulos, etiquetas, botones ni lemas; solo siglas (FHL, ODS, APR). La jerarquía se hace con peso, tamaño o color.
 - **Sin tracking expandido.** Interletraje normal; en titulares grandes, como mucho un leve ajuste negativo (`--tracking-tight`).
 - **Mezcla de pesos en una misma frase:** titular en light con las palabras clave en semibold ("Por el desarrollo **equitativo** de los territorios").
-- **Títulos de lámina:** carbón, semibold, 40 px sobre lámina de 1280 × 720, siempre en el mismo lugar.
-- **Texto corrido:** regular 400, interlineado 1,5.
+- **Texto corrido:** regular 400. Títulos de lámina: carbón, semibold.
 - **Escala de tamaños (razón 1,25), obligatoria en láminas, posts y brochure.** Ningún texto lleva un tamaño fuera de la escala (salvo el folio de 12 px y los íconos). Cada formato se ancla en su título:
 
   | Formato | Peldaños (px) |
@@ -139,11 +140,16 @@ Tres versiones; en pantalla va siempre a color o en blanco.
 
 ### Mesh con grano
 Para portadas, cierres y piezas de convocatoria.
-- Siempre azul y carbón, más como mucho un tercer color: naranja o verde, nunca los dos juntos (azul-carbón-naranja, azul-carbón-verde o solo azul-carbón); el último hace de fondo.
-- 6 a 9 manchas circulares sólidas, difuminadas con un desenfoque de unas 0,1 veces el lado corto de la pieza (`--mesh-blur`).
-- Grano encima (ver abajo).
-- Nunca más de tres colores, y nunca naranja con verde. El texto blanco va sobre la zona azul o carbón; el verde queda lejos del texto.
+- Siempre azul y carbón, más como mucho un tercer color: naranja o verde, nunca los dos juntos. El último hace de fondo.
+- 6 a 9 manchas circulares sólidas, difuminadas con un desenfoque de unas 0,1 veces el lado corto de la pieza (`--mesh-blur`), con grano encima.
+- Lo fijo es el efecto. Los colores (dentro de la regla) y las formas, posiciones y tamaños de las manchas varían en cada pieza: se aleatorizan, no se copia un fondo.
+- El texto blanco va sobre la zona azul o carbón; el verde queda lejos del texto. Vale igual para la trama.
 - Receta de referencia: `editor-huella`, función `drawMeshFondo`.
+
+### Trama de puntos
+Fondo de puntos de medio tono en azul y carbón, con una mancha verde y grano encima. Se usa en los posts de convocatoria de cargo ("Buscamos…") y en portadas, igual que el mesh con grano. Es un recurso gráfico de Huella Local, no un efecto suelto.
+- Se genera con `Proyectos\trama-huella\index.html` (formato, tamaño y ángulo del punto, colores y grano).
+- Valores del post de Zona Norte (diciembre de 2026): punto de 8 px, ángulo de 71° y grano de 0,13 (`2026\12_DICIEMBRE\Post Encargado DT Zona Norte\fondo-trama.js`).
 
 ### Grano
 Ruido fractal en blanco y negro, en modo overlay, con opacidad entre 0,08 y 0,16 (`--grano-opacidad`, `--grano-blend`). Va sobre el mesh y sobre el color plano.
@@ -231,30 +237,36 @@ Flechas: `→` en texto, en naranja, o el ícono `arrow_forward`.
 
 ## Ilustración
 
-La ilustración no es obligatoria en ninguna pieza. Hay tres tipos:
+La ilustración no es obligatoria en ninguna pieza. Hay dos tipos:
 
 - **Panorámica azul paisaje:** paisaje en línea azul sobre fondo blanco, a sangre al pie de invitaciones y de las láminas de firmas. Archivos: `assets/illustrations/vallenar.png`, `assets/illustrations/mejillones/Mejillones.png`, `assets/illustrations/san-esteban.png`.
   - **Se puede hacer a partir de cualquier foto** con el skill `paisaje-grabado` (`skills/paisaje-grabado/`). Es un tratamiento de la foto, no un dibujo: parte del contorno azul `#7A80A3` del PSD de Antonio (que conserva la imagen), con un grabado suave curvado por la propia foto, línea nítida en los bordes y cielo blanco. Nada se mueve de lugar.
   - Foto ideal: vista ancha y frontal, horizonte a media altura, cerros al fondo, plano abierto al medio, textura adelante, cielo azul despejado y luz pareja. Con cielo nublado se pasa la máscara del cielo de Photoshop (Select › Sky).
   - El skill también trae la réplica exacta del PSD de Antonio (`--modo psd`: contorno suave azul con velo lila `#D0D1E0`). El PSD está en `uploads/ilustración FHL.psd`.
   - Para el editor de gráficas del kit, `--transparente` entrega solo el azul sobre fondo transparente, que es como el editor usa las panorámicas.
-- **Panorámica a color de Chile:** la geografía de norte a sur en color. Archivos: `assets/illustrations/chile-panorama.png`, `assets/illustrations/chile-panorama-lineart.png`. Se pueden hacer otros elementos en este mismo estilo.
 - **Isométricas de usos de espacios:** para mostrar plazas o territorios en uso. Por hacer.
 
 Reglas: la ilustración no se recorta ni lleva texto encima. Claude no dibuja ilustraciones propias; se encargan o se toman de una serie de un mismo autor, recoloreada a la paleta. La panorámica azul hecha desde una foto con `paisaje-grabado` sí vale, porque sale de la foto.
 
 ---
 
-## Componentes web
+## Piezas de redes y documentos
 
-| Componente | Descripción |
-| --- | --- |
-| `Button` | Botón de acción, en capitalización normal. Variantes: `primary` (naranja), `secondary` (contorno sobre claro), `inverse` (contorno blanco sobre azul o foto) y `ghost` (enlace de texto) |
-| `Badge` | Etiqueta compacta. Variantes: `primary`, `accent`, `verde`, `outline`, `subtle`, `muted` |
-| `Card` | Superficie blanca con borde y sombra al pasar el mouse. Solo web |
-| `StatDisplay` | Cifra grande con etiqueta y subetiqueta opcional |
-| `DataTable` | Tabla de comparación: encabezado azul, filas alternadas, valores en bold |
-| `EjeCard` | Tarjeta de eje de plan (número, título y acción). Solo web |
+Lo que cada pieza tiene de propio. Todo lo demás (escala, grilla, color, recursos) sale de las secciones de arriba. Cada pieza parte de la última hecha del mismo tipo.
+
+- **Posts, carruseles e historias:** post de 1080 × 1350 px (grilla de 6 columnas × 10 filas, margen 43,2 px) e historia de 1080 × 1920. Carrusel con portada de foto en duotono carbón sobre azul (Encuesta Bicentenario UC, 9 láminas, `2026\11_NOVIEMBRE\Post Encuesta Bicentenario`). Inauguraciones con fotos a sangre en serie (Arica, 4 láminas). Curso o webinar con portada, "qué aprenderás" y "a quién" más una historia (Localizando la Resiliencia). El enlace de postulación va en el texto para pegar, no en la imagen.
+- **Convocatoria de cargo ("Buscamos…"):** va sobre mesh o sobre trama, no sobre fondo claro. Se entrega con una versión de cada fondo (Encargado/a de Diálogo Territorial, Zona Norte, 1 de diciembre).
+- **Fichas y propuestas en carta:** hoja de 816 × 1056 px (8,5 × 11 in) con la escala del brochure y margen de 56 px. Franja azul de 8 px arriba y naranja abajo, portada de foto de 436 px con velo azul desde abajo, bajada en light de 27 px, cifras y listas separadas por una línea fina naranja arriba. Se exporta a PDF desde el HTML (Propuesta Localab y Ficha Podcast, `2026\12_DICIEMBRE`).
+- **Invitación con mapa de recorrido:** 768 × 1024 px; mapa en el tercio superior (412 px), bloque verde con la palabra "Invitación", título, bajada y cuerpo justificado, y los tres logos al pie sobre una línea. Se arma en Canva; las medidas están en `medidas-originales.md` (IP3 Punitaqui, `2026\11_NOVIEMBRE`).
+- **Boletín LinkedIn:** portada, una imagen por zona y una de destacado; el texto va en LinkedIn y no lleva color. Lo arma el skill `boletin-linkedin`.
+- **Comunicación interna:** cada pieza tiene su generador en `Proyectos\` y se regenera por persona.
+  - *Saludo de cumpleaños* (`cumpleanos`): lienzo de 2000 × 571, salida de 8042 × 2296; foto en duotono carbón sobre blanco. **Excepción pedida por Antonio:** replica la plantilla de Illustrator y conserva el título en mayúsculas y la pastilla carbón; no se corrige con las reglas del sistema.
+  - *Nuevo ingreso* (`nuevo-ingreso`): 7577 × 3250 px; el texto se propone antes de generar y no se reemplaza `assets\fondo.jpg`.
+  - *Credencial* (`credenciales`): 53 × 85 mm con 2 mm de sangrado (57 × 89 mm). Fondo mesh, foto en círculo, logo y QR dentro de la zona de información (2,5 mm del corte), y la foto bajo la ranura del cordón. Se imprime en hojas de 500 × 330 mm según la matriz de la imprenta.
+
+---
+
+## Web: interacción y botones
 
 Interacción en la web:
 - Tarjetas: al pasar el mouse sube la sombra, sin mover ni cambiar color.
@@ -274,9 +286,7 @@ La referencia es el botón del Hero de huellalocal.cl (decidido el 2026-11-25): 
 
 El foco de teclado lleva además un contorno de 3 px, azul (blanco sobre azul o foto), separado 3 px.
 
-Radios: botones 5 px; tarjetas web 10 px; paneles grandes 16 px; pastillas 9999 px.
-
-Después de cambiar componentes, revisar con `check_design_system` el espacio de nombres exacto (`window.<Namespace>`) para montarlos en las tarjetas HTML.
+Radios: botones 5 px; tarjetas web 10 px; paneles grandes 16 px.
 
 ---
 
@@ -296,20 +306,18 @@ tokens/
 
 assets/
   brand/                           Logos color, blanco y negro; firma; sello FECU Social
-  illustrations/                   Panorámica a color de Chile y panorámicas azules
+  illustrations/                   Panorámicas azules de territorios
   textures/                        Degradé azul y textura de papel
-  referencias/                     Afiche de seminario, referencia final
   partners/                        Logos de aliados (Ministerio de Desarrollo Social)
-  paccc/                           Íconos y fondos de PACCC Los Andes
 
 skills/
   paisaje-grabado/                 Foto de paisaje -> panorámica azul tipo grabado (script, instrucciones y ejemplo)
 
-components/core/                   Componentes web (Button, Badge, Card, StatDisplay, EjeCard, DataTable)
-guidelines/                        Tarjetas de referencia: color, tipografía, espaciado, logo, láminas, documentos, ilustración
-slides/                            Láminas 1280 × 720 (por rehacer con la nueva grilla)
-posts/                             Posts 1080 × 1350 con texto; posts/plantillas sin texto
-templates/                         Deck, sitio web, afiche de evento, firma y pliego de firmas (generar.py + LEEME con las medidas)
+guidelines/brand-documents.card.html   Documentos formales (invitaciones, cartas, convenios)
+templates/                         Firma de correo y pliego de firmas (generar.py + LEEME con las medidas)
+caso-de-estudio/                   La biblia de la marca: identidad, presentaciones, otras piezas y mantención
+herramientas/auditoria/            Revisa tamaños, márgenes, solapes y colores de una pieza
+uploads/                           Solo el PSD base de paisaje-grabado
 ```
 
 ---
@@ -318,9 +326,9 @@ templates/                         Deck, sitio web, afiche de evento, firma y pl
 
 - **Cifras:** definir con qué filtros del Visor se toma cada cifra de cada producto, y dejarlo escrito junto a la cifra.
 - **Colores extra en los tokens:** la paleta definitiva son los 7 colores del caso de estudio (decidido el 2026-11-19). En `tokens/colors.css` aún quedan el periwinkle `#8488BC` (marcos de posts) y el verde musgo `#78AA6D`; salen de los tokens, y hay que revisar qué piezas los usan antes de quitarlos.
-- **Pastillas:** erradicadas también en la web. El componente `Badge` y el radio de 9999 px quedan por retirar.
+- **Pastillas:** erradicadas también en la web. Queda por retirar el radio de 9999 px de los tokens.
 - **Uso del amarillo:** definir dónde y cuánto.
 - **Íconos, tipografía y márgenes:** pulirlos (tamaños y trazo de los íconos, escala tipográfica, márgenes).
 - **Ilustraciones isométricas** de usos de espacios.
-- **Láminas y deck antiguos** (`slides/`, `templates/deck-presentacion`): son anteriores; todo lo nuevo está en el caso de estudio. Dejarlos de archivo o borrarlos.
-- **Regenerar este readme y `SKILL.md` desde el caso de estudio,** una vez que tenga todos los módulos.
+- **Láminas por iniciativa** (Punitaqui, Taltal, Freirina): sumar sus reglas al caso de estudio.
+- **Caso de estudio:** agregar los módulos de posts y de comunicación interna con las piezas nuevas.
