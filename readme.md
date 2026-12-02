@@ -4,6 +4,8 @@
 
 > "Gracias al aporte de empresas, desarrollamos iniciativas de infraestructura y equipamiento, permitiendo que los municipios accedan a financiamiento público para ejecutar obras de alto impacto social."
 
+El caso de estudio (`caso-de-estudio/index.html`) es la biblia de la marca: ahí está todo lo nuevo, y de ahí nacen los productos y el skill. Lo que haya en `templates/` y `slides/` es anterior y queda de archivo.
+
 Este sistema es la fuente de reglas de todos los productos de comunicación. Cada producto (PPT institucional, boletín, web, brochure, dípticos, posts, documentos) hereda de aquí. Si una regla falta o choca con una pieza, se corrige primero el sistema y después la pieza.
 
 Última revisión: 20 de octubre de 2026, a partir de la auditoría del sistema.
@@ -12,7 +14,7 @@ Este sistema es la fuente de reglas de todos los productos de comunicación. Cad
 
 ## Cifras de impacto
 
-El sistema no guarda cifras. Las cifras de impacto (beneficiarios, iniciativas, inversión pública, veces aporte privado) salen de una sola fuente con fecha de corte, que alimenta la PPT, la web, el brochure y el boletín. La fuente está por definir (ver Pendientes).
+El sistema no guarda cifras. Las cifras de impacto (beneficiarios, iniciativas, inversión pública, veces aporte privado) salen de una sola fuente con fecha de corte, que alimenta la PPT, la web, el brochure y el boletín. La fuente es el **Visor Huella Local** (Power BI). Cada cifra se toma con los filtros que corresponden a la pieza (zona, comuna, estado u otro) y se cita con sus filtros y la fecha de corte.
 
 ---
 
@@ -22,7 +24,7 @@ Cada producto tiene su plantilla y una periodicidad de revisión. En cada revisi
 
 | Producto | Revisión | Plantilla |
 | --- | --- | --- |
-| PPT institucional (español, después inglés) | Trimestral | `templates/deck-presentacion` (por rehacer con la nueva grilla) |
+| PPT institucional (español, después inglés) | Trimestral | Caso de estudio, capítulo Presentaciones (grilla y láminas modelo) |
 | Boletín | Trimestral y anual | — |
 | Web | Trimestral, junto con la PPT | `templates/website` |
 | Brochure y dípticos | Semestral | — |
@@ -32,6 +34,7 @@ Cada producto tiene su plantilla y una periodicidad de revisión. En cada revisi
 | Afiches de seminario | Por evento | `templates/afiche-evento` |
 | Firma de correo | Cuando hay cambios | `templates/firma` |
 | Documentos formales (invitaciones, cartas, convenios) | Por documento | `guidelines/brand-documents.card.html` |
+| Pliego de firmas (inauguraciones, convenios) | Por proyecto | `templates/pliego-firmas` (formato fijado en el .ai de Arica, 2026-11-17; se genera, no se rediseña) |
 
 Las versiones vigentes de cada producto viven en Drive, en `1. Diseño FHL › 00 Editables vigentes`.
 
@@ -58,13 +61,14 @@ Las versiones vigentes de cada producto viven en Drive, en `1. Diseño FHL › 0
 | --- | --- | --- |
 | Azul | `#7A80A3` | Color principal: franja superior, fondos de color, lámina frase, cifras secundarias |
 | Naranja | `#E28757` | Acento: cifras protagonistas, barra de realce, franja inferior |
+| Amarillo | `#FECC52` | Séptimo color de la paleta; su uso se define al pulir el sistema |
 | Verde | `#8DC899` | El de la huella del logo; tercer color del mesh |
-| Carbón | `#4D4E56` | Texto y títulos; también puede ir en el mesh |
+| Carbón | `#4D4E56` | Texto y títulos; también en el mesh y en el duotono carbón sobre azul |
 | Gris de fondo | `#F7F8F9` | El único gris de fondo, para láminas, posts y web |
 | Blanco | `#FFFFFF` | Superficie de láminas y documentos |
 
 - Solo se usan colores de la paleta.
-- El carbón es color de texto, nunca fondo plano de una lámina, bloque o pieza. La única excepción es el mesh, donde el carbón puede ser una de sus manchas o su base. En ningún otro recurso se usa gris.
+- El carbón es color de texto, nunca fondo plano de una lámina, bloque o pieza. Las excepciones son el mesh, donde el carbón puede ser una de sus manchas o su base, y el duotono carbón sobre azul en fotos. En ningún otro recurso se usa gris.
 - Sobre azul (fondo plano o foto con velo azul) los textos, cifras y líneas van en blanco. El naranja como texto o línea va sobre blanco o gris claro; sobre azul solo como bloque (barra de realce, cuadro de compañía).
 - Los degradés sobre foto son azules (azul de opaco a transparente). Nunca en gris ni en carbón.
 - Si un color no da contraste, se cambia el tamaño o el fondo, nunca el color.
@@ -89,12 +93,22 @@ Tres versiones; en pantalla va siempre a color o en blanco.
 - **Montserrat** es la única familia, en pesos 300, 400, 500, 600 y 700.
   - **300 light** solo en titulares y frases grandes, mezclado con semibold. Nunca en texto corrido.
   - **800 extrabold y 900 black están prohibidos.** El token `--font-black` queda limitado a 700.
-- **Excepción serif:** en afiches de seminario, el titular principal puede ir en Roboto Serif, mezclando bold y regular por palabra. Todo lo demás sigue en Montserrat. Referencia: `assets/referencias/afiche-seminario-final.png`.
+- **Siempre Montserrat, sin excepciones** (decidido el 2026-11-19; se quitó la excepción de Roboto Serif en afiches).
 - **Jerarquía con peso, tamaño o color.** Nunca con mayúsculas ni con interletraje abierto.
 - **Sin tracking expandido.** Interletraje normal; en titulares grandes, como mucho un leve ajuste negativo (`--tracking-tight`).
 - **Mezcla de pesos en una misma frase:** titular en light con las palabras clave en semibold ("Por el desarrollo **equitativo** de los territorios").
 - **Títulos de lámina:** carbón, semibold, 40 px sobre lámina de 1280 × 720, siempre en el mismo lugar.
-- **Texto corrido:** regular 400, interlineado 1,55.
+- **Texto corrido:** regular 400, interlineado 1,5.
+- **Escala de tamaños (razón 1,25), obligatoria en láminas, posts y brochure.** Ningún texto lleva un tamaño fuera de la escala (salvo el folio de 12 px y los íconos). Cada formato se ancla en su título:
+
+  | Formato | Peldaños (px) |
+  | --- | --- |
+  | Láminas 1280 × 720 y posts 1080 × 1350 | 13 · 16 · 20 · 26 · 32 · **40** · 50 · 62 · 78 · 98 · 122 · 152 · 190 · 238 · 298 (el 298 solo en posts) |
+  | Brochure A4 (794 px) | 11 · 14 · 17 · 22 · 27 · **34** · 42 · 53 · 66 · 83 · 104 · 130 · 162 · 203 · 253 |
+
+  Usos: 13 folio, pies y fuentes · 16 texto corrido y etiquetas · 20 texto de apoyo y bajadas · 26 subtítulos y destacados · 32 títulos secundarios · 40 título de lámina (fijo) · 50 y 62 frases · 78 portadas · 98 y más, cifras. El título de lámina es siempre 40: si no cabe, se parte en dos líneas, no se achica.
+- **Interlineado:** texto corrido de láminas y brochure 1,5; texto de posts y frases grandes 1,3; titulares de varias líneas 1,2; cifras 0,9 a 1. **Todos los párrafos de una misma pieza llevan el mismo interlineado**; nunca por debajo de 1,05.
+- **Chequeo:** `herramientas/auditoria` mide cada texto de una fuente HTML (tamaño en escala, pesos, tracking, mayúsculas, márgenes, solapes, interlineado). Se corre antes de dar una pieza por buena.
 
 ---
 
@@ -125,10 +139,10 @@ Tres versiones; en pantalla va siempre a color o en blanco.
 
 ### Mesh con grano
 Para portadas, cierres y piezas de convocatoria.
-- 2 o 3 colores de la paleta: azul, verde y carbón; el último hace de fondo.
+- Siempre azul y carbón, más como mucho un tercer color: naranja o verde, nunca los dos juntos (azul-carbón-naranja, azul-carbón-verde o solo azul-carbón); el último hace de fondo.
 - 6 a 9 manchas circulares sólidas, difuminadas con un desenfoque de unas 0,1 veces el lado corto de la pieza (`--mesh-blur`).
 - Grano encima (ver abajo).
-- Nunca muchos colores ni naranja en el mesh. El texto blanco va sobre la zona azul o carbón; el verde queda lejos del texto.
+- Nunca más de tres colores, y nunca naranja con verde. El texto blanco va sobre la zona azul o carbón; el verde queda lejos del texto.
 - Receta de referencia: `editor-huella`, función `drawMeshFondo`.
 
 ### Grano
@@ -139,7 +153,9 @@ Un color plano de la paleta con grano y una sola frase grande, en light con las 
 
 ### Barra naranja de realce
 Una palabra o frase corta en blanco sobre un bloque naranja, una vez por pieza.
-- El bloque se ajusta al alto de las letras (no a todo el interlineado), con relleno lateral, y lleva esquinas levemente redondeadas (radio 4 px).
+- El bloque se ajusta al texto, nunca a un ancho fijo: alto de unas 1,05 veces el cuerpo de la letra (no todo el interlineado), relleno derecho de 0,15 em y esquinas levemente redondeadas. Medido en los posts de Cisnes y Freirina de Antonio.
+- Al inicio de una línea, el relleno izquierdo es de 0,03 em: el borde del bloque queda en la columna del texto de arriba y la primera letra casi pegada a él. En medio de una línea, el relleno es de 0,15 em a cada lado.
+- No hay barras de ancho fijo ni bloques que pasen más allá del texto, ni bloque blanco con letras azules: siempre naranja (o azul sobre fondo oscuro) con letras blancas.
 - El bloque nunca se corre fuera de la columna ni queda descuadrado respecto del resto del titular.
 
 ### Cifras protagonistas
@@ -160,11 +176,11 @@ Foto en duotono a sangre con el nombre del capítulo en grande, en blanco. Puede
 
 - **Documental, nunca de banco de imágenes.** Personas, obras, instancias participativas, territorios.
 - **Dos tratamientos:**
-  - **Duotono** (sombras azul, luces blanco) para portadas y separadores. Procedimiento de Antonio en Photoshop:
+  - **Duotono** para portadas y separadores, en dos versiones: azul sobre blanco (sombras azul, luces blanco) y **carbón sobre azul** (sombras carbón, luces azul), que funciona muy bien. Procedimiento de Antonio en Photoshop:
     1. Abrir la foto y, en Canales, quedarse con el **verde**.
     2. **Niveles** sobre el verde: negro 0, medios 0,81, blanco 224. El blanco se ajusta por foto para que el cielo y los grises claros queden lo más blancos posible.
     3. Cargar el canal como selección e **invertirla**.
-    4. Apagar la capa de la foto, crear una capa blanca debajo y una capa de **color sólido azul** (`#7A80A3`) con la selección como máscara. Antonio usa a veces carbón en vez de azul, según la pieza.
+    4. Apagar la capa de la foto, crear una capa blanca debajo y una capa de **color sólido azul** (`#7A80A3`) con la selección como máscara. Para el duotono carbón sobre azul, la capa de abajo es azul en vez de blanca y la de color sólido es carbón (`#4D4E56`).
     - Resultado: color pleno en las sombras, blanco en las luces, sin grises. No se imita con filtros CSS (escala de grises + aclarar da un gris plano).
     - Receta en código: `Proyectos/energia-que-deja-huella/duotono.mjs` (mismos pasos y valores, con sharp).
   - **Color natural** para obras, personas e instancias.
@@ -183,8 +199,8 @@ Foto en duotono a sangre con el nombre del capítulo en grande, en blanco. Puede
 ## Etiquetas y antetítulos
 
 - Las láminas no llevan antetítulo: el capítulo vive en el folio.
-- No hay pastilla sobre el título.
-- En redes, cuando haga falta una etiqueta: pastilla azul con texto blanco en bold, a tamaño legible, con esquinas apenas redondeadas.
+- No hay pastilla sobre el título, ni sobre la foto, ni en posts de redes. Las pastillas y etiquetas tipo "Polpaico se Cuadra" están erradicadas.
+- En redes la jerarquía se hace con peso, tamaño y color dentro del título (primera línea en naranja bold, resto en azul light, lo clave en bold), como en los posts de Sierra Gorda y Colombia Malambo (`2026\10_OCTUBRE`).
 
 ---
 
@@ -233,7 +249,7 @@ Reglas: la ilustración no se recorta ni lleva texto encima. Claude no dibuja il
 
 | Componente | Descripción |
 | --- | --- |
-| `Button` | Botón de acción, en capitalización normal. Variantes: `primary` (naranja), `secondary` (contorno), `ghost`, `dark` (azul) |
+| `Button` | Botón de acción, en capitalización normal. Variantes: `primary` (naranja), `secondary` (contorno sobre claro), `inverse` (contorno blanco sobre azul o foto) y `ghost` (enlace de texto) |
 | `Badge` | Etiqueta compacta. Variantes: `primary`, `accent`, `verde`, `outline`, `subtle`, `muted` |
 | `Card` | Superficie blanca con borde y sombra al pasar el mouse. Solo web |
 | `StatDisplay` | Cifra grande con etiqueta y subetiqueta opcional |
@@ -242,11 +258,23 @@ Reglas: la ilustración no se recorta ni lleva texto encima. Claude no dibuja il
 
 Interacción en la web:
 - Tarjetas: al pasar el mouse sube la sombra, sin mover ni cambiar color.
-- Botones: al pasar el mouse suben 1 px y oscurecen el relleno.
+- Botones: al pasar el mouse suben 1 px y cambian de relleno dentro de la paleta, sin oscurecer (tabla de abajo).
 - Enlaces de acción: de azul a naranja.
 - Transiciones de 0,25 s (`--transition-base`); sin animaciones decorativas.
 
-Radios: botones y tarjetas web 10 px; paneles grandes 16 px; pastillas 9999 px.
+### Botones
+
+La referencia es el botón del Hero de huellalocal.cl (decidido el 2026-11-25): radio 5 px (`--radius-button`), Montserrat 600, borde de 1,5 px y sin sombra. Alto 48 px con texto de 16 px; tamaño chico (`sm`), 44 px con texto de 14 px. Las variantes `dark` y el tamaño `lg` quedan retirados.
+
+| Variante | Dónde | En reposo | Al pasar el mouse y con foco |
+| --- | --- | --- | --- |
+| `primary` | Acción principal | Relleno naranja, texto blanco | Relleno blanco, borde naranja, texto carbón |
+| `secondary` | Sobre blanco o gris claro | Borde azul, texto carbón | Relleno azul, texto blanco |
+| `inverse` | Sobre azul o foto | Borde y texto blancos | Relleno blanco, texto azul |
+
+El foco de teclado lleva además un contorno de 3 px, azul (blanco sobre azul o foto), separado 3 px.
+
+Radios: botones 5 px; tarjetas web 10 px; paneles grandes 16 px; pastillas 9999 px.
 
 Después de cambiar componentes, revisar con `check_design_system` el espacio de nombres exacto (`window.<Namespace>`) para montarlos en las tarjetas HTML.
 
@@ -281,17 +309,18 @@ components/core/                   Componentes web (Button, Badge, Card, StatDis
 guidelines/                        Tarjetas de referencia: color, tipografía, espaciado, logo, láminas, documentos, ilustración
 slides/                            Láminas 1280 × 720 (por rehacer con la nueva grilla)
 posts/                             Posts 1080 × 1350 con texto; posts/plantillas sin texto
-templates/                         Deck, sitio web, afiche de evento y firma
+templates/                         Deck, sitio web, afiche de evento, firma y pliego de firmas (generar.py + LEEME con las medidas)
 ```
 
 ---
 
 ## Pendientes
 
-- **Fuente única de cifras de impacto,** con fecha de corte.
-- **Colores extra en los tokens:** `tokens/colors.css` todavía incluye periwinkle `#8488BC` (marcos de posts), amarillo `#FECC52` y verde musgo `#78AA6D` (logo). Falta decidir si se quedan.
-- **Duotono en carbón:** Antonio lo usa a veces, pero la regla de color dice que el carbón no va en ningún recurso salvo el mesh. Falta decidir cuál manda.
-- **Íconos:** perfeccionar su uso (tamaños, trazo, cuándo sí y cuándo no).
+- **Cifras:** definir con qué filtros del Visor se toma cada cifra de cada producto, y dejarlo escrito junto a la cifra.
+- **Colores extra en los tokens:** la paleta definitiva son los 7 colores del caso de estudio (decidido el 2026-11-19). En `tokens/colors.css` aún quedan el periwinkle `#8488BC` (marcos de posts) y el verde musgo `#78AA6D`; salen de los tokens, y hay que revisar qué piezas los usan antes de quitarlos.
+- **Pastillas:** erradicadas también en la web. El componente `Badge` y el radio de 9999 px quedan por retirar.
+- **Uso del amarillo:** definir dónde y cuánto.
+- **Íconos, tipografía y márgenes:** pulirlos (tamaños y trazo de los íconos, escala tipográfica, márgenes).
 - **Ilustraciones isométricas** de usos de espacios.
-- **Láminas y deck del sistema** (`slides/`, `templates/deck-presentacion`): todavía tienen franja verde, degradés y títulos antiguos. Se rehacen con la plantilla de la PPT institucional.
-- **Tipografía y márgenes:** quedaron en "lo vemos" en la auditoría, sin comentario.
+- **Láminas y deck antiguos** (`slides/`, `templates/deck-presentacion`): son anteriores; todo lo nuevo está en el caso de estudio. Dejarlos de archivo o borrarlos.
+- **Regenerar este readme y `SKILL.md` desde el caso de estudio,** una vez que tenga todos los módulos.

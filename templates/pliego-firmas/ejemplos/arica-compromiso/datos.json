@@ -1,0 +1,94 @@
+{
+  "id": "arica-compromiso",
+  "titulo": "Nuevo alumbrado público para Avenida Santiago Arata",
+  "parrafos": [
+    {
+      "texto": "Este proyecto fue diseñado en el marco de la **Mesa de Convergencia por el Desarrollo Local de Arica.** Es fruto de la colaboración entre la Ilustre Municipalidad de Arica, las empresas Terminal Puerto Arica (TPA), Ultraport, Cementos Bío Bío, Mallplaza, Ultramar Agencia Marítima-Ulog, y Fundación Huella Local. Su ejecución fue financiada por el **Gobierno Regional de Arica y Parinacota.**"
+    },
+    {
+      "texto": "Hoy celebramos 3,8 kilómetros de luz, pero esto no termina aquí. Quienes firmamos este pliego nos comprometemos a dar continuidad a este trabajo conjunto para seguir construyendo una ciudad más segura, más acogedora y con más oportunidades para todos.",
+      "estilo": "destacado"
+    }
+  ],
+  "encabezado_x": 78.97,
+  "encabezado": [
+    {
+      "archivo": "../arica/logos/gore-core.png",
+      "alto": 82.4
+    },
+    {
+      "archivo": "../arica/logos/arica-municipalidad.png",
+      "alto": 79.64
+    }
+  ],
+  "mesa": "../arica/logos/mesa-arica.png",
+  "firmas": [
+    {
+      "entidad": "Ilustre Municipalidad de Arica"
+    },
+    {
+      "entidad": "Terminal Puerto Arica (TPA)"
+    },
+    {
+      "entidad": "Ultraport"
+    },
+    {
+      "entidad": "Cementos Bío Bío"
+    },
+    {
+      "entidad": "Mallplaza"
+    },
+    {
+      "entidad": "Ultramar Agencia Marítima-Ulog"
+    },
+    {
+      "entidad": "Colbún"
+    },
+    {
+      "entidad": "Fundación Huella Local"
+    }
+  ],
+  "pie": [
+    {
+      "archivo": "../arica/logos/tpa.png",
+      "alto": 52.06,
+      "cy": 1579.42
+    },
+    {
+      "archivo": "../arica/logos/ultraport.png",
+      "alto": 40.23,
+      "cy": 1577.63
+    },
+    {
+      "archivo": "../arica/logos/cbb.png",
+      "alto": 63.98,
+      "cy": 1575.2
+    },
+    {
+      "archivo": "../../assets/mallplaza.svg",
+      "alto": 113.5,
+      "cy": 1568.45
+    },
+    {
+      "archivo": "../arica/logos/ultramar.png",
+      "alto": 55.47,
+      "cy": 1579.07
+    },
+    {
+      "archivo": "../arica/logos/ulog.png",
+      "alto": 69.47,
+      "cy": 1574.13
+    },
+    {
+      "archivo": "logos/colbun-40.png",
+      "alto": 56.0,
+      "cy": 1576.0
+    },
+    {
+      "archivo": "../../assets/huella-local.svg",
+      "alto": 60.6,
+      "cy": 1571.5
+    }
+  ],
+  "pie_escala": 0.88
+}

@@ -1,97 +1,39 @@
-<!-- @dsCard group="Posts" viewport="1080x1350" name="Post — Título + Imagen" subtitle="Franja periwinkle · logo color · título en banda naranja · imagen del proyecto · franja naranja" -->
+<!-- @dsCard group="Posts" viewport="1080x1350" name="Post — Título + Imagen" subtitle="Barras naranjas ceñidas al texto en el margen · un solo tamaño de letra · imagen del proyecto · medidas de la grilla del caso de estudio" -->
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <link rel="stylesheet" href="../styles.css">
   <style>
+    /* Grilla del caso de estudio: margen 43,2 · franja azul 19,4 · franja naranja 21,9 · logo a 711 / 66 con alto 67,7 */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body {
-      width: var(--post-w); height: var(--post-h); overflow: hidden;
-      font-family: var(--font-primary);
-      background: var(--color-post-bg);
-    }
-    .post {
-      width: var(--post-w); height: var(--post-h);
-      display: flex; flex-direction: column;
-      background: var(--color-post-bg);
-      position: relative;
-    }
+    html, body { width: 1080px; height: 1350px; overflow: hidden; font-family: var(--font-primary); }
+    .po { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: var(--color-post-bg); }
+    .po > * { position: absolute; }
+    .fa { left: 0; top: 0; width: 1080px; height: 19.4px; background: var(--hl-azul-500); }
+    .fn { left: 0; bottom: 0; width: 1080px; height: 21.9px; background: var(--hl-naranja-500); }
+    .logo { left: 711px; top: 66px; height: 67.7px; width: auto; }
 
-    /* Frame stripes */
-    .stripe-top    { flex: none; height: var(--post-stripe); background: var(--color-post-frame); }
-    .stripe-bottom { flex: none; height: var(--post-stripe); background: var(--color-post-accent); }
+    /* Todo el título en un solo tamaño (62): cambia el peso y el color, nunca el tamaño */
+    .barra { left: 43.2px; font-size: 62px; line-height: 66px; margin-left: -.03em; white-space: nowrap; }
+    .barra span { display: inline-block; height: 66px; background: var(--hl-naranja-500); color: #fff; font-weight: 700; border-radius: 6px; padding: 0 .15em 0 .03em; }
+    .linea { left: 43.2px; font-size: 62px; line-height: 66px; font-weight: 700; color: var(--hl-azul-500); white-space: nowrap; }
 
-    /* Header — logo top right */
-    .header {
-      flex: none;
-      display: flex; align-items: center; justify-content: flex-end;
-      padding: 32px var(--post-margin) 28px;
-    }
-    .logo { height: 60px; width: auto; display: block; }
-
-    /* Title band — full-bleed orange */
-    .title-band {
-      flex: none;
-      background: var(--color-post-accent);
-      padding: 12px var(--post-margin);
-    }
-    .title-band h1 {
-      font-size: 74px; font-weight: var(--font-bold); line-height: 1.0;
-      color: #ffffff; letter-spacing: -0.01em;
-      text-align: center;
-      white-space: nowrap;
-    }
-
-    /* Subtitle — slate, centered */
-    .subtitle {
-      flex: none;
-      padding: 26px var(--post-margin) 30px;
-      text-align: center;
-    }
-    .subtitle p {
-      font-size: 52px; font-weight: var(--font-regular); line-height: 1.12;
-      color: var(--hl-azul-500);
-    }
-    .subtitle strong { font-weight: var(--font-bold); }
-
-    /* Image */
-    .figure {
-      flex: 1;
-      margin: 0 var(--post-margin) 32px;
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      background: var(--hl-gray-150);
-      display: flex; align-items: center; justify-content: center;
-    }
-    .img-ph {
-      color: var(--hl-gray-400);
-      font-size: var(--text-lg); font-weight: var(--font-semibold);
-
-    }
+    .ph { left: 43.2px; top: 448px; width: 993.6px; height: 850px; border-radius: 11px; background: var(--hl-gray-150); overflow: hidden; display: flex; align-items: center; justify-content: center; color: var(--hl-gray-400); font-size: 16px; font-weight: 600; }
   </style>
 </head>
 <body>
-  <div class="post">
-    <div class="stripe-top"></div>
+  <section class="po">
+    <div class="fa"></div>
+    <div class="fn"></div>
+    <img class="logo" src="../assets/brand/logo-color-v2.svg" alt="Huella Local">
 
-    <div class="header">
-      <img class="logo" src="../assets/brand/logo-color-v2.svg" alt="Huella Local">
-    </div>
+    <div class="barra" style="top: 184px;"><span>Una nueva plaza</span></div>
+    <!-- la «j» sobresale a la izquierda: relleno izquierdo de .1em en esta barra -->
+    <div class="barra" style="top: 260px; margin-left: -.1em;"><span style="padding-left: .1em;">junto a la comunidad</span></div>
+    <div class="linea" style="top: 336px;">en Antuco</div>
 
-    <div class="title-band">
-      <h1>Una nueva plaza</h1>
-    </div>
-
-    <div class="subtitle">
-      <p>junto a la comunidad <strong>en Antuco</strong></p>
-    </div>
-
-    <div class="figure">
-      <span class="img-ph">Imagen objetivo del proyecto</span>
-    </div>
-
-    <div class="stripe-bottom"></div>
-  </div>
+    <div class="ph">Imagen objetivo del proyecto</div>
+  </section>
 </body>
 </html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Láminas con contenido real</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap">
+<style>
+:root{--azul:#7A80A3;--naranja:#E28757;--verde:#8DC899;--carbon:#4D4E56;--gris:#F7F8F9;--muted:#6B6D79;--line:#D1D3DC}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#777;font-family:Montserrat,"Segoe UI",Arial,sans-serif;color:var(--carbon);-webkit-font-smoothing:antialiased}
+.s{position:relative;width:1280px;height:720px;overflow:hidden;background:#fff}
+.g{position:absolute;display:flex;flex-direction:column}
+.end{justify-content:flex-end}.mid{justify-content:center}
+b{font-weight:600}
+.fa{position:absolute;left:0;top:0;width:1280px;height:6px;background:var(--azul)}
+.fn{position:absolute;left:0;bottom:0;width:1280px;height:6px;background:var(--naranja)}
+.t{font-size:40px;line-height:1.2;font-weight:600;letter-spacing:-0.01em}
+.sub{font-size:20px;line-height:1.4;font-weight:400;color:var(--muted)}
+.et{font-size:16px;line-height:1.45}
+.pie{font-size:12px;line-height:1.4;color:var(--muted)}
+.num{font-weight:600;letter-spacing:-0.025em;line-height:.9}
+.fl{border-top:1px solid var(--line)}
+.fol{flex-direction:row;align-items:flex-end;justify-content:space-between}
+.fol img{height:20px;width:auto}
+.fol span{font-size:12px;color:var(--muted)}
+.dot{display:inline-block;width:28px;height:8px;margin-right:10px;vertical-align:middle}
+.bar{height:30px}
+.row{display:flex;align-items:center}
+.val{font-size:26px;font-weight:600;letter-spacing:-0.02em;margin-left:14px;white-space:nowrap}
+</style>
+</head>
+<body>
+
+<!-- A. Comparación de indicadores -->
+<section class="s" id="a">
+  <div class="fa"></div><div class="fn"></div>
+  <div class="g" data-c="0" data-r="0" data-w="8" data-h="1"><div class="t">¿Qué vemos desde Huella Local?</div></div>
+  <div class="g end" data-c="8" data-r="0" data-w="4" data-h="1" style="align-items:flex-end;text-align:right"><div class="et" style="font-size:13px;line-height:1.7"><span class="dot" style="background:var(--azul)"></span>Comunas mejor ICVU<br><span class="dot" style="background:var(--naranja)"></span>Zonas de rezago Ñuble</div></div>
+
+  <div class="g" data-c="0" data-r="1" data-w="12" data-h="2" style="flex-direction:row;border-top:1px solid var(--line)">
+    <div style="width:314px;padding:20px 24px 0 0;font-size:16px;line-height:1.35;font-weight:500">Pobreza comunal por ingresos<br><span style="font-weight:400;color:var(--muted)">CASEN</span></div>
+    <div style="flex:1;padding-top:22px">
+      <div class="row"><div class="bar" style="width:calc((100% - 170px)*0.0725);background:var(--azul)"></div><div class="val">1%</div></div>
+      <div class="row" style="margin-top:12px"><div class="bar" style="width:calc(100% - 170px);background:var(--naranja)"></div><div class="val">13,80%</div></div>
+    </div>
+  </div>
+  <div class="g" data-c="0" data-r="3" data-w="12" data-h="2" style="flex-direction:row;border-top:1px solid var(--line)">
+    <div style="width:314px;padding:20px 24px 0 0;font-size:16px;line-height:1.35;font-weight:500">N° funcionarios planta y contrata</div>
+    <div style="flex:1;padding-top:22px">
+      <div class="row"><div class="bar" style="width:calc(100% - 170px);background:var(--azul)"></div><div class="val">876</div></div>
+      <div class="row" style="margin-top:12px"><div class="bar" style="width:calc((100% - 170px)*0.0731);background:var(--naranja)"></div><div class="val">64</div></div>
+    </div>
+  </div>
+  <div class="g" data-c="0" data-r="5" data-w="12" data-h="2" style="flex-direction:row;border-top:1px solid var(--line)">
+    <div style="width:314px;padding:20px 24px 0 0;font-size:16px;line-height:1.35;font-weight:500">Ingresos municipales propios permanentes per cápita</div>
+    <div style="flex:1;padding-top:22px">
+      <div class="row"><div class="bar" style="width:calc(100% - 170px);background:var(--azul)"></div><div class="val">$679.240</div></div>
+      <div class="row" style="margin-top:12px"><div class="bar" style="width:calc((100% - 170px)*0.137);background:var(--naranja)"></div><div class="val">$93.070</div></div>
+    </div>
+  </div>
+  <div class="g fol" data-c="0" data-r="7" data-w="12" data-h="1"><img src="img/logo-color-v2.svg" alt="Huella Local"><span>SINIM, 2024 · Índice de Calidad de Vida Urbana UC-CChC &nbsp;·&nbsp; ¿Qué vemos? · 4</span></div>
+</section>
+
+<!-- B. Tres pasos -->
+<section class="s" id="b">
+  <div class="fa"></div>
+  <div class="g" data-c="0" data-r="0" data-w="9" data-h="1"><div class="t">¿Cómo funciona la inversión pública?</div></div>
+  <div class="g" data-c="0" data-r="1" data-w="4" data-h="4"><div class="fl" style="border-top:2px solid var(--azul);padding-top:8px"><div class="num" style="font-size:122px;font-weight:300;color:var(--azul)">1</div><div style="font-size:20px;line-height:1.4;font-weight:400;margin-top:22px;padding-right:20px">Los municipios pueden <b>postular a fondos públicos</b> para construir obras.</div></div></div>
+  <div class="g" data-c="4" data-r="1" data-w="4" data-h="4"><div class="fl" style="border-top:2px solid var(--azul);padding-top:8px"><div class="num" style="font-size:122px;font-weight:300;color:var(--azul)">2</div><div style="font-size:20px;line-height:1.4;font-weight:400;margin-top:22px;padding-right:20px">Para obtener el financiamiento, es necesario contar con <b>funcionarios expertos</b> para diseñar los programas o proyectos.</div></div></div>
+  <div class="g" data-c="8" data-r="1" data-w="4" data-h="4"><div class="fl" style="border-top:2px solid var(--naranja);padding-top:8px"><div class="num" style="font-size:122px;font-weight:300;color:var(--naranja)">3</div><div style="font-size:20px;line-height:1.4;font-weight:400;margin-top:22px">Las municipalidades que no cuentan con el equipo técnico necesario, <b>atraen menos recursos.</b></div></div></div>
+  <img src="img/foto-b.jpg" alt="" style="position:absolute;left:0;top:468px;width:1280px;height:252px;object-fit:cover">
+</section>
+
+<!-- C. Etapas de la Mesa -->
+<section class="s" id="c">
+  <div class="fa"></div><div class="fn"></div>
+  <div class="g" data-c="0" data-r="0" data-w="11" data-h="1"><div class="t">Mesa de Convergencia por el Desarrollo Local</div></div>
+  <div class="g" data-c="0" data-r="1" data-w="12" data-h="1" style="justify-content:flex-end">
+    <div style="display:flex;height:14px;gap:3px"><div style="flex:2;background:var(--azul)"></div><div style="flex:3;background:var(--naranja)"></div><div style="flex:13;background:var(--verde)"></div></div>
+    <div class="pie" style="margin-top:8px">Duración relativa de cada etapa</div>
+  </div>
+  <div class="g" data-c="0" data-r="2" data-w="4" data-h="5"><div class="fl" style="border-top:2px solid var(--azul);padding-top:14px"><div style="display:flex;align-items:baseline;gap:14px"><span class="num" style="font-size:78px;font-weight:300;color:var(--azul)">1</span><span style="font-size:32px;font-weight:600;letter-spacing:-0.01em">2 meses</span></div><div style="font-size:20px;font-weight:600;margin:22px 0 16px;line-height:1.25">Vinculación</div><div class="et" style="font-size:16px;padding-right:24px"><div class="fl" style="padding:14px 0">Comuna/s priorizada/s</div><div class="fl" style="padding:14px 0">Mapa de actores locales</div><div class="fl" style="padding:14px 0">Análisis de cartera de proyectos</div></div></div></div>
+  <div class="g" data-c="4" data-r="2" data-w="4" data-h="5"><div class="fl" style="border-top:2px solid var(--naranja);padding-top:14px"><div style="display:flex;align-items:baseline;gap:14px"><span class="num" style="font-size:78px;font-weight:300;color:var(--naranja)">2</span><span style="font-size:32px;font-weight:600;letter-spacing:-0.01em">3 meses</span></div><div style="font-size:20px;font-weight:600;margin:22px 0 16px;line-height:1.25">Convergencia de actores</div><div class="et" style="font-size:16px;padding-right:24px"><div class="fl" style="padding:14px 0">1er Encuentro: presentación alianza</div><div class="fl" style="padding:14px 0">Aportes y firmas de convenios</div><div class="fl" style="padding:14px 0">Priorización cartera de proyecto</div><div class="fl" style="padding:14px 0">Constitución Mesa, 1ra Sesión</div></div></div></div>
+  <div class="g" data-c="8" data-r="2" data-w="4" data-h="5"><div class="fl" style="border-top:2px solid var(--verde);padding-top:14px"><div style="display:flex;align-items:baseline;gap:14px"><span class="num" style="font-size:78px;font-weight:300;color:var(--verde)">3</span><span style="font-size:32px;font-weight:600;letter-spacing:-0.01em">12 - 14 meses</span></div><div style="font-size:20px;font-weight:600;margin:22px 0 16px;line-height:1.25">Gobernanza y ejecución de iniciativas</div><div class="et" style="font-size:16px"><div class="fl" style="padding:14px 0">Desarrollo de proyectos, 2da Sesión</div><div class="fl" style="padding:14px 0">Postulación a FF.PP, 3ra Sesión</div><div class="fl" style="padding:14px 0">Ejecución de proyectos</div><div class="fl" style="padding:14px 0">Renovación Alianza</div></div></div></div>
+  <div class="g fol" data-c="0" data-r="7" data-w="12" data-h="1"><img src="img/logo-color-v2.svg" alt="Huella Local"><span>Gobernanza · 12</span></div>
+</section>
+
+<!-- D. Qué dicen las empresas -->
+<section class="s" id="d">
+  <div class="fa"></div><div class="fn"></div>
+  <div class="g" data-c="0" data-r="0" data-w="9" data-h="1"><div class="t">¿Qué dicen las empresas?</div></div>
+  <div class="g" data-c="0" data-r="1" data-w="10" data-h="1"><div class="sub">Modelo Huella Local v/s Acciones tradicionales de RSE/Sostenibilidad</div></div>
+
+  <div class="g" data-c="0" data-r="2" data-w="12" data-h="2" style="flex-direction:row;border-top:1px solid var(--line)">
+    <div style="width:416px;padding:22px 40px 0 0;font-size:16px;line-height:1.5;font-weight:400">El modelo de FHL permite a su empresa vincularse con comunidades para el desarrollo de iniciativas que generan <b>mayor, igual o menor inversión</b> en el territorio.</div>
+    <div style="flex:1;padding-top:22px">
+      <div style="display:flex;height:44px;gap:3px"><div style="flex:96;background:var(--naranja)"></div><div style="flex:4;background:var(--azul)"></div></div>
+      <div style="display:flex;justify-content:space-between;margin-top:12px;align-items:baseline"><div><span class="num" style="font-size:40px;color:var(--naranja)">96%</span><span style="font-size:16px;margin-left:12px">Mayor inversión</span></div><div style="text-align:right"><span class="num" style="font-size:40px;color:var(--azul)">4%</span><span style="font-size:16px;margin-left:12px">Igual inversión</span></div></div>
+    </div>
+  </div>
+  <div class="g" data-c="0" data-r="4" data-w="12" data-h="2" style="flex-direction:row;border-top:1px solid var(--line)">
+    <div style="width:416px;padding:22px 40px 0 0;font-size:16px;line-height:1.5;font-weight:400">El modelo de FHL permite a su empresa vincularse con comunidades para el desarrollo de iniciativas que llegan a <b>más beneficiarios, la misma cantidad o menos beneficiarios.</b></div>
+    <div style="flex:1;padding-top:22px">
+      <div style="display:flex;height:44px;gap:3px"><div style="flex:76;background:var(--naranja)"></div><div style="flex:24;background:var(--azul)"></div></div>
+      <div style="display:flex;justify-content:space-between;margin-top:12px;align-items:baseline"><div><span class="num" style="font-size:40px;color:var(--naranja)">76%</span><span style="font-size:16px;margin-left:12px">Más beneficiarios</span></div><div style="text-align:right"><span class="num" style="font-size:40px;color:var(--azul)">24%</span><span style="font-size:16px;margin-left:12px">Misma cantidad</span></div></div>
+    </div>
+  </div>
+  <div class="g fol" data-c="0" data-r="7" data-w="12" data-h="1"><img src="img/logo-color-v2.svg" alt="Huella Local"><span>Elaboración propia a partir de proyecto de evaluación de experiencia MIDESO, 2023 &nbsp;·&nbsp; Gobernanza · 18</span></div>
+</section>
+
+<!-- E. Presencia en el territorio -->
+<section class="s" id="e">
+  <div class="fa"></div><div class="fn"></div>
+  <div class="g" data-c="0" data-r="0" data-w="9" data-h="1"><div class="t">Presencia en el territorio</div></div>
+  <div class="g" data-c="0" data-r="1" data-w="3" data-h="3"><div class="fl" style="border-top:2px solid var(--naranja);padding-top:12px"><div class="num" style="font-size:152px;color:var(--naranja)">56</div><div style="font-size:26px;margin-top:12px">comunas</div></div></div>
+  <div class="g" data-c="0" data-r="4" data-w="3" data-h="3"><div class="fl" style="padding-top:12px"><div class="num" style="font-size:98px">3</div><div style="font-size:20px;line-height:1.35;margin-top:12px">países: Chile, Paraguay y Colombia</div></div></div>
+  <div class="g" data-c="4" data-r="1" data-w="4" data-h="6"><div id="e1"></div></div>
+  <div class="g" data-c="8" data-r="1" data-w="4" data-h="6"><div id="e2"></div></div>
+  <div class="g fol" data-c="0" data-r="7" data-w="12" data-h="1"><img src="img/logo-color-v2.svg" alt="Huella Local"><span>Impacto · 34</span></div>
+</section>
+
+<!-- F. Vialidad, infraestructura y servicios básicos -->
+<section class="s" id="f">
+  <div class="fa"></div>
+  <img src="img/foto-f.jpg" alt="" style="position:absolute;left:773px;top:0;width:507px;height:720px;object-fit:cover">
+  <div class="g" data-c="0" data-r="0" data-w="8" data-h="2"><div class="t">Vialidad, infraestructura<br>y servicios básicos</div></div>
+  <div id="f1" class="g" data-c="0" data-r="2" data-w="7" data-h="5"></div>
+  <div class="g fol" data-c="0" data-r="7" data-w="7" data-h="1"><img src="img/logo-color-v2.svg" alt="Huella Local"><span>Impacto · 35</span></div>
+</section>
+
+<!-- G. De la desconfianza a la apertura -->
+<section class="s" id="g7">
+  <div style="position:absolute;left:0;top:120px;width:640px;height:600px;background:var(--gris)"></div>
+  <div style="position:absolute;left:640px;top:120px;width:640px;height:600px;background:var(--azul)"></div>
+  <div class="g" data-c="0" data-r="0" data-w="11" data-h="1"><div class="t">De la desconfianza a la apertura</div></div>
+  <div class="g" data-c="0" data-r="1" data-w="5" data-h="3"><div class="et" style="font-size:16px;font-weight:600;color:var(--muted)">Al comienzo</div><div style="font-size:40px;line-height:1.2;font-weight:300;margin-top:18px">“¿Quiénes son estos que le lavan la cara a los privados?”</div></div>
+  <div class="g" data-c="7" data-r="1" data-w="5" data-h="3"><div class="et" style="font-size:16px;font-weight:600;color:#fff">Después del proceso</div><div style="font-size:40px;line-height:1.2;font-weight:300;margin-top:18px;color:#fff">“Hoy nadie está cerrado a hacer cosas con los privados.”</div></div>
+  <div class="g" data-c="0" data-r="5" data-w="5" data-h="2"><div class="fl" style="border-top:2px solid var(--naranja);padding-top:14px;display:flex;gap:22px;align-items:flex-start"><div class="num" style="font-size:98px;color:var(--naranja)">+70</div><div style="font-size:16px;line-height:1.4;padding-top:6px">puntos porcentuales creció la confianza alta del municipio hacia las empresas.</div></div></div>
+  <div class="g" data-c="7" data-r="5" data-w="5" data-h="2"><div style="border-top:2px solid #fff;padding-top:14px;display:flex;gap:22px;align-items:flex-start"><div class="num" style="font-size:98px;color:#fff">x3</div><div style="font-size:16px;line-height:1.4;padding-top:6px;color:#fff;max-width:300px">se triplicó la percepción de alta capacidad de gestión durante el proceso.</div></div></div>
+  <div class="g fol" data-c="0" data-r="7" data-w="5" data-h="1"><img src="img/logo-color-v2.svg" alt="Huella Local"><span>Impacto · 36</span></div>
+</section>
+
+<script>
+var MX=72,MY=52,COLS=12,ROWS=8,GUT=24,SW=1280,SH=720,CW=(SW-2*MX-(COLS-1)*GUT)/COLS,RH=(SH-2*MY-(ROWS-1)*GUT)/ROWS;
+var X=function(c){return MX+c*(CW+GUT)},W=function(n){return n*CW+(n-1)*GUT},Y=function(r){return MY+r*(RH+GUT)},H=function(n){return n*RH+(n-1)*GUT};
+document.querySelectorAll('.g').forEach(function(e){var c=+e.dataset.c,r=+e.dataset.r,w=+e.dataset.w,h=+e.dataset.h;
+  e.style.left=X(c)+'px';e.style.top=Y(r)+'px';e.style.width=W(w)+'px';e.style.height=H(h)+'px'});
+
+/* E: regiones de norte a sur, en dos columnas */
+var REG=[['Arica y Parinacota','Arica'],['Antofagasta','Ollagüe · Mejillones · Tocopilla · Calama'],['Atacama','Freirina'],['Coquimbo','Punitaqui · Combarbalá · Canela'],['Valparaíso','San Esteban · Los Andes'],['Metropolitana','Renca · San Pedro · Lampa · Conchalí · Tiltil · Lo Espejo · Paine · Colina · Pirque'],['B. O’Higgins','La Estrella'],
+ ['Maule','Teno · Licantén · Constitución'],['Biobío','Talcahuano · Alto Biobío · Quilleco · Antuco · San Rosendo · Cabrero · Tucapel · Laja · Mulchén · Negrete · Nacimiento · Yumbel · Los Ángeles · Santa Bárbara · Quilaco'],['La Araucanía','Melipeuco'],['Los Lagos','Cochamó · Quemchi · Queilén · Quinchao · Quellón · Puqueldón · Calbuco'],['Aysén','Cisnes · Guaitecas'],['Magallanes y Antártica','Timaukel']];
+function reg(el,list){el.innerHTML=list.map(function(r){return '<div style="border-top:1px solid #D1D3DC;padding:11px 0 12px"><div style="font-size:16px;font-weight:600">'+r[0]+'</div><div style="font-size:13px;line-height:1.4;color:#4D4E56;margin-top:3px">'+r[1]+'</div></div>'}).join('')}
+reg(document.getElementById('e1'),REG.slice(0,7));reg(document.getElementById('e2'),REG.slice(7));
+
+/* F: ocho indicadores */
+var MET=[['153,4','Km pavimentados de calles, caminos y ciclovías'],['25','Km de vías públicas iluminadas'],['70.488','m² de infraestructura deportiva'],['67.012','m² de áreas verdes'],['3.700','m² de infraestructura educacional'],['9.417','Arranques de agua potable'],['839','Uniones domiciliarias de alcantarillado'],['1.350','Conexiones domiciliarias de electricidad']];
+document.getElementById('f1').innerHTML='<div style="display:grid;grid-template-columns:1fr 1fr;column-gap:24px;height:100%;grid-template-rows:repeat(4,1fr)">'+MET.map(function(m,i){return '<div style="border-top:'+(i<2?'2px solid #E28757':'1px solid #D1D3DC')+';padding-top:12px"><div class="num" style="font-size:50px;color:#E28757">'+m[0]+'</div><div style="font-size:13px;line-height:1.35;margin-top:8px;max-width:300px">'+m[1]+'</div></div>'}).join('')+'</div>';
+</script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "id": "arica",
+  "titulo": "Nuevo alumbrado público para Avenida Santiago Arata",
+  "parrafos": [
+    {"texto": "Este proyecto fue diseñado en el marco de la **Mesa de Convergencia por el Desarrollo Local de Arica.** Es fruto de la colaboración entre la Ilustre Municipalidad de Arica, las empresas Terminal Puerto Arica (TPA), Ultraport, Cementos Bío Bío, Mallplaza, Ultramar Agencia Marítima-Ulog, y Fundación Huella Local. Su ejecución fue financiada por el **Gobierno Regional de Arica y Parinacota.**"},
+    {"texto": "Hoy la avenida Santiago Arata se ilumina con la fuerza de quienes trabajaron unidos para hacerlo posible. Son 3,8 kilómetros de luz que nos invitan a caminar tranquilos, a volver a casa sin temor y a recorrer juntos una ciudad más segura y más acogedora.", "estilo": "destacado"}
+  ],
+  "ilustracion": "ilustracion-arica.png",
+  "encabezado_x": 78.97,
+  "encabezado": [
+    {"archivo": "logos/gore-core.png", "alto": 82.4},
+    {"archivo": "logos/arica-municipalidad.png", "alto": 79.64}
+  ],
+  "mesa": "logos/mesa-arica.png",
+  "pie": [
+    {"archivo": "logos/tpa.png", "alto": 52.06, "x": 84.28, "cy": 1579.42},
+    {"archivo": "logos/ultraport.png", "alto": 40.23, "x": 406.32, "cy": 1577.63},
+    {"archivo": "logos/cbb.png", "alto": 63.98, "x": 805.76, "cy": 1575.2},
+    {"archivo": "../../assets/mallplaza.svg", "alto": 113.5, "x": 1088.3, "cy": 1568.45},
+    {"archivo": "logos/ultramar.png", "alto": 55.47, "x": 1322.12, "cy": 1579.07},
+    {"archivo": "logos/ulog.png", "alto": 69.47, "x": 1732.59, "cy": 1574.13},
+    {"archivo": "../../assets/huella-local.svg", "alto": 60.6, "x": 2009.1, "cy": 1571.5}
+  ]
+}

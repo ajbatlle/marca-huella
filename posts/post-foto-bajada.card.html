@@ -1,84 +1,36 @@
-<!-- @dsCard group="Posts" viewport="1080x1350" name="Post — Foto + Bajada" subtitle="Franja periwinkle · foto enmarcada · título naranja + realce periwinkle bajo la imagen" -->
+<!-- @dsCard group="Posts" viewport="1080x1350" name="Post — Foto + Bajada" subtitle="Foto con margen · barra naranja ceñida al texto bajo la imagen · un solo tamaño de letra · medidas del tipo A del caso de estudio (San Esteban)" -->
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <link rel="stylesheet" href="../styles.css">
   <style>
+    /* Tipo A del caso de estudio: foto de 184 a 1090, barra ceñida (relleno izq. .03em, der. .15em) y una línea en negrita, cuerpo 62 */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body {
-      width: var(--post-w); height: var(--post-h); overflow: hidden;
-      font-family: var(--font-primary);
-      background: var(--color-post-bg);
-    }
-    .post {
-      width: var(--post-w); height: var(--post-h);
-      display: flex; flex-direction: column;
-      background: var(--color-post-bg);
-    }
-    .stripe-top    { flex: none; height: var(--post-stripe); background: var(--color-post-frame); }
-    .stripe-bottom { flex: none; height: var(--post-stripe); background: var(--color-post-accent); }
+    html, body { width: 1080px; height: 1350px; overflow: hidden; font-family: var(--font-primary); }
+    .po { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: var(--color-post-bg); }
+    .po > * { position: absolute; }
+    .fa { left: 0; top: 0; width: 1080px; height: 19.4px; background: var(--hl-azul-500); }
+    .fn { left: 0; bottom: 0; width: 1080px; height: 21.9px; background: var(--hl-naranja-500); }
+    .logo { left: 711px; top: 66px; height: 67.7px; width: auto; }
 
-    .header {
-      flex: none;
-      display: flex; align-items: center; justify-content: flex-end;
-      padding: 32px var(--post-margin) 20px;
-    }
-    .logo { height: 60px; width: auto; display: block; }
+    .ph { left: 43.2px; top: 184px; width: 993.6px; height: 906px; border-radius: 11px; background: var(--hl-gray-150); overflow: hidden; display: flex; align-items: center; justify-content: center; color: var(--hl-gray-400); font-size: 16px; font-weight: 600; }
 
-    /* Framed photo */
-    .figure {
-      flex: 1;
-      margin: 0 var(--post-margin);
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      background: var(--hl-gray-150);
-      display: flex; align-items: center; justify-content: center;
-    }
-    .img-ph {
-      color: var(--hl-gray-400);
-      font-size: var(--text-lg); font-weight: var(--font-semibold);
-
-    }
-
-    /* Caption title under photo */
-    .caption {
-      flex: none;
-      padding: 30px var(--post-margin) 32px;
-    }
-    .caption .line1 {
-      font-size: 70px; font-weight: var(--font-regular); line-height: 1.04;
-      color: var(--hl-naranja-500); letter-spacing: -0.01em;
-    }
-    .caption .line2 {
-      display: inline-block;
-      margin-top: 12px;
-      font-size: 70px; font-weight: var(--font-bold); line-height: 1.2;
-      color: #ffffff; letter-spacing: -0.01em;
-      background: var(--color-post-frame);
-      padding: 4px 20px;
-      border-radius: var(--radius-xs);
-    }
+    .barra { left: 43.2px; top: 1127px; font-size: 62px; line-height: 66px; margin-left: -.03em; white-space: nowrap; }
+    .barra span { display: inline-block; height: 66px; background: var(--hl-naranja-500); color: #fff; font-weight: 700; border-radius: 6px; padding: 0 .15em 0 .03em; }
+    .linea { left: 43.2px; top: 1203px; font-size: 62px; line-height: 76px; font-weight: 700; color: var(--hl-azul-500); white-space: nowrap; }
   </style>
 </head>
 <body>
-  <div class="post">
-    <div class="stripe-top"></div>
+  <section class="po">
+    <div class="fa"></div>
+    <div class="fn"></div>
+    <img class="logo" src="../assets/brand/logo-color-v2.svg" alt="Huella Local">
 
-    <div class="header">
-      <img class="logo" src="../assets/brand/logo-color-v2.svg" alt="Huella Local">
-    </div>
+    <div class="ph">Fotografía del proyecto</div>
 
-    <div class="figure">
-      <span class="img-ph">Fotografía del proyecto</span>
-    </div>
-
-    <div class="caption">
-      <div class="line1">Cuatro nuevas canchas</div>
-      <div class="line2">para Salamanca</div>
-    </div>
-
-    <div class="stripe-bottom"></div>
-  </div>
+    <div class="barra"><span>Cuatro nuevas canchas</span></div>
+    <div class="linea">para Salamanca</div>
+  </section>
 </body>
 </html>

@@ -1,0 +1,85 @@
+{
+  "mapa": "localidades-freirina.svg",
+  "salida": "lamina-freirina-A1.svg",
+  "pretitulo": "Comuna de",
+  "titulo": "Freirina",
+  "unidadesPorKm": 21.25,
+  "interior": [
+    "capote",
+    "nicolasa",
+    "quebradita",
+    "carrizalillo"
+  ],
+  "guias": {
+    "izq": [
+      {
+        "id": "san-juan",
+        "y": 550
+      },
+      {
+        "id": "los-loros",
+        "y": 599
+      },
+      {
+        "id": "freirina",
+        "y": 697
+      },
+      {
+        "id": "vicuna-mackenna",
+        "y": 746
+      },
+      {
+        "id": "las-tablas",
+        "y": 795
+      },
+      {
+        "id": "los-bronces",
+        "y": 1370,
+        "xcol": 300
+      }
+    ],
+    "der": [
+      {
+        "id": "tatara",
+        "y": 640
+      },
+      {
+        "id": "maitencillo",
+        "y": 730
+      }
+    ],
+    "abajo": [
+      {
+        "id": "chanaral-de-aceituno",
+        "y": 2228
+      }
+    ]
+  },
+  "iconos": [
+    {
+      "tipo": "apr",
+      "x": 896.3,
+      "y": 594.4
+    },
+    {
+      "tipo": "planta",
+      "x": 956.8,
+      "y": 581.4
+    },
+    {
+      "tipo": "apr",
+      "x": 1144.2,
+      "y": 631.4
+    },
+    {
+      "tipo": "apr",
+      "x": 1239.3,
+      "y": 648.8
+    },
+    {
+      "tipo": "apr",
+      "x": 309.2,
+      "y": 2031.6
+    }
+  ]
+}

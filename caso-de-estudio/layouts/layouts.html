@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Layouts de láminas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&display=swap">
+<style>
+:root{--azul:#7A80A3;--naranja:#E28757;--verde:#8DC899;--carbon:#4D4E56;--gris:#F7F8F9;--muted:#6B6D79;--line:#D1D3DC}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#777;font-family:Montserrat,"Segoe UI",Arial,sans-serif;color:var(--carbon);-webkit-font-smoothing:antialiased}
+.s{position:relative;width:1280px;height:720px;overflow:hidden;background:#fff}
+.s>img.f,.s>.ph{position:absolute;object-fit:cover}
+.g{position:absolute;display:flex;flex-direction:column}
+.end{justify-content:flex-end}.mid{justify-content:center}
+b{font-weight:600}
+.t{font-size:40px;line-height:1.2;font-weight:600;letter-spacing:-0.01em}
+.et{font-size:16px;line-height:1.45}
+.pie{font-size:12px;line-height:1.4;color:var(--muted)}
+.num{font-weight:600;letter-spacing:-0.025em;line-height:.9}
+.fl{border-top:1px solid var(--line)}
+.fol{flex-direction:row;align-items:flex-end;justify-content:space-between}
+.fol img{height:20px;width:auto}
+.fol span{font-size:12px;color:var(--muted)}
+.fa{position:absolute;left:0;top:0;width:1280px;height:6px;background:var(--azul)}
+.fn{position:absolute;left:0;bottom:0;width:1280px;height:6px;background:var(--naranja)}
+.ms{font-family:'Material Symbols Outlined';font-weight:300;font-style:normal;font-size:44px;line-height:1;letter-spacing:normal;text-transform:none;display:inline-block;white-space:nowrap;font-variation-settings:'FILL' 0,'wght' 300,'GRAD' 0,'opsz' 48;-webkit-font-feature-settings:'liga';font-feature-settings:'liga'}
+.gradb{position:absolute;left:0;bottom:0;width:100%;background:linear-gradient(to top,rgba(122,128,163,.96),rgba(122,128,163,0))}
+.w{color:#fff}
+</style>
+</head>
+<body>
+
+<!-- 1. Portada: foto a sangre y degradé azul al pie -->
+<section class="s" id="s1">
+  <img class="f" src="img/l1.jpg" alt="Lago y cordillera en Futaleufú" style="inset:0;width:100%;height:100%">
+  <div class="gradb" style="height:520px"></div>
+  <div class="g" data-c="0" data-r="0" data-w="3" data-h="1"><img src="img/logo-blanco-v2.svg" alt="Huella Local" style="height:34px;width:auto;align-self:flex-start"></div>
+  <div class="g end w" data-c="0" data-r="4" data-w="9" data-h="4"><div style="font-size:62px;line-height:1.2;font-weight:300;letter-spacing:-0.015em">Por el desarrollo <b>equitativo</b><br>de los territorios</div><div style="font-size:16px;margin-top:26px">Presentación institucional 2026</div></div>
+</section>
+
+<!-- 2. Separador: foto en duotono a sangre, cuadro de compañía y nombre del capítulo -->
+<section class="s" id="s2">
+  <canvas id="c2" style="position:absolute;left:0;top:0;width:1280px;height:720px"></canvas>
+  <img class="f" src="img/l2g.jpg" alt="Mesa de convergencia" style="inset:0;width:100%;height:100%;mix-blend-mode:multiply;opacity:.6">
+  <div class="g w" data-c="0" data-r="4" data-w="12" data-h="4" style="flex-direction:row;align-items:flex-end;justify-content:flex-start;gap:28px"><div style="width:82px;height:82px;background:var(--naranja);border-radius:4px;margin-bottom:12px;flex:none"></div><div style="font-size:122px;line-height:.95;font-weight:600;letter-spacing:-0.03em;margin-bottom:-6px">Gobernanza</div></div>
+</section>
+
+<!-- 3. Visión, misión y valores: banda de paisaje y tres columnas -->
+<section class="s" id="s3">
+  <img class="f" src="img/l3.jpg" alt="Camino y cordillera en Futaleufú" style="left:0;top:0;width:1280px;height:428px">
+  <div style="position:absolute;left:0;top:0;width:1280px;height:210px;background:linear-gradient(to bottom,rgba(122,128,163,.92),rgba(122,128,163,0))"></div>
+  <div class="g w" data-c="0" data-r="0" data-w="9" data-h="1"><div class="t">Visión, misión y valores</div></div>
+  <div class="g" data-c="0" data-r="5" data-w="4" data-h="3"><div class="fl" style="border-top:1px solid var(--carbon);padding-top:14px"><div style="font-size:16px;font-weight:600;color:var(--naranja)">Visión</div><div style="font-size:26px;line-height:1.3;font-weight:300;margin-top:12px;padding-right:16px">Impulsar un desarrollo equitativo de los territorios.</div></div></div>
+  <div class="g" data-c="4" data-r="5" data-w="4" data-h="3"><div class="fl" style="border-top:1px solid var(--carbon);padding-top:14px"><div style="font-size:16px;font-weight:600;color:var(--naranja)">Misión</div><div style="font-size:26px;line-height:1.3;font-weight:300;margin-top:12px;padding-right:16px">Ser una institución promotora del desarrollo local a través de procesos de articulación colaborativa en los territorios.</div></div></div>
+  <div class="g" data-c="8" data-r="5" data-w="4" data-h="3"><div class="fl" style="border-top:1px solid var(--carbon);padding-top:14px"><div style="font-size:16px;font-weight:600;color:var(--naranja)">Valores</div><div style="font-size:26px;line-height:1.3;font-weight:300;margin-top:12px;padding-right:16px">Solidaridad, colaboración, búsqueda de la excelencia y justicia territorial.</div></div></div>
+  <div class="fn"></div>
+</section>
+
+<!-- 4. Actores y recursos: cuatro columnas con ícono -->
+<section class="s" id="s4">
+  <style>#s4 .et{display:grid;grid-template-rows:144px 76px 54px}#s4 .et .fl{padding-top:14px!important;padding-bottom:14px!important}#s4 .et+div{margin-top:18px!important}</style>
+  <div class="fa"></div><div class="fn"></div>
+  <div class="g" data-c="0" data-r="0" data-w="9" data-h="1"><div class="t">Actores y recursos</div></div>
+  <div class="g" data-c="0" data-r="1" data-w="3" data-h="6"><div class="fl" style="border-top:2px solid var(--azul);padding-top:20px"><span class="ms" style="color:var(--azul);font-size:68px">account_balance</span><div style="font-size:26px;font-weight:600;margin:24px 0 20px;white-space:nowrap;line-height:1.2">Institución pública</div><div class="et" style="font-size:20px"><div class="fl" style="padding:18px 14px 18px 0">Coherencia en la acción dada por los instrumentos de planificación</div><div class="fl" style="padding:18px 0">Facultades de gestión de fondos públicos</div></div><div style="font-size:20px;font-weight:600;color:var(--naranja);margin-top:30px">Capital político</div></div></div>
+  <div class="g" data-c="3" data-r="1" data-w="3" data-h="6"><div class="fl" style="border-top:2px solid var(--azul);padding-top:20px"><span class="ms" style="color:var(--azul);font-size:68px">groups</span><div style="font-size:26px;font-weight:600;margin:24px 0 20px;white-space:nowrap;line-height:1.2">Comunidad</div><div class="et" style="font-size:20px"><div class="fl" style="padding:18px 14px 18px 0">Validez/pertinencia a los procesos (cultural-territorial)</div><div class="fl" style="padding:18px 0">Sostenibilidad posterior a las iniciativas</div></div><div style="font-size:20px;font-weight:600;color:var(--naranja);margin-top:30px">Capital cultural</div></div></div>
+  <div class="g" data-c="6" data-r="1" data-w="3" data-h="6"><div class="fl" style="border-top:2px solid var(--azul);padding-top:20px"><span class="ms" style="color:var(--azul);font-size:68px">apartment</span><div style="font-size:26px;font-weight:600;margin:24px 0 20px;white-space:nowrap;line-height:1.2">Privados</div><div class="et" style="font-size:20px"><div class="fl" style="padding:18px 0">Recursos pecuniarios</div><div class="fl" style="padding:18px 0">HH profesionales</div><div class="fl" style="padding:18px 0">Innovación</div></div><div style="font-size:20px;font-weight:600;color:var(--naranja);margin-top:30px">Capital económico</div></div></div>
+  <div class="g" data-c="9" data-r="1" data-w="3" data-h="6"><div class="fl" style="border-top:2px solid var(--azul);padding-top:20px"><span class="ms" style="color:var(--azul);font-size:68px">handshake</span><div style="font-size:26px;font-weight:600;margin:24px 0 20px;white-space:nowrap;line-height:1.2">Sociedad civil</div><div class="et" style="font-size:20px"><div class="fl" style="padding:18px 14px 18px 0">Capacidad de articulación y apoyo técnico.</div><div class="fl" style="padding:18px 0">“Tercero confiable”</div></div><div style="font-size:20px;font-weight:600;color:var(--naranja);margin-top:30px">Capital social</div></div></div>
+  <div class="g fol" data-c="0" data-r="7" data-w="12" data-h="1"><img src="img/logo-color-v2.svg" alt="Huella Local"><span>RIMISP, 2018 &nbsp;·&nbsp; Gobernanza · 13</span></div>
+</section>
+
+<!-- 5. Cómo trabajamos: foto a sangre y cinco etapas -->
+<section class="s" id="s5">
+  <img class="f" src="img/l5.jpg" alt="Jornada de participación" style="left:0;top:0;width:483px;height:720px">
+  <div class="g" data-c="5" data-r="0" data-w="7" data-h="1"><div class="t">Cómo trabajamos</div></div>
+  <div class="g" data-c="5" data-r="1" data-w="7" data-h="6" style="justify-content:space-between" id="steps"></div>
+  <div class="g fol" data-c="5" data-r="7" data-w="7" data-h="1"><img src="img/logo-color-v2.svg" alt="Huella Local"><span>Brochure institucional · 4</span></div>
+</section>
+
+<!-- 6. Ámbitos de acción: tres fotos a sangre en serie -->
+<section class="s" id="s6">
+  <div class="g" data-c="0" data-r="0" data-w="9" data-h="1"><div class="t">Nuestros ámbitos de acción</div></div>
+  <div class="g" data-c="0" data-r="1" data-w="4" data-h="7" style="overflow:hidden"><img class="f" src="img/l6a.jpg" alt="Mesa de trabajo" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><div class="gradb" style="height:230px"></div><div class="w" style="position:absolute;left:32px;right:32px;bottom:32px"><div style="font-size:40px;font-weight:600;letter-spacing:-0.02em;line-height:1.2">Gobernanza</div></div></div>
+  <div class="g" data-c="4" data-r="1" data-w="4" data-h="7" style="overflow:hidden"><img class="f" src="img/l6b.jpg" alt="Plaza de Mejillones" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><div class="gradb" style="height:230px"></div><div class="w" style="position:absolute;left:32px;right:32px;bottom:32px"><div style="font-size:40px;font-weight:600;letter-spacing:-0.02em;line-height:1.2">Desarrollo territorial</div></div></div>
+  <div class="g" data-c="8" data-r="1" data-w="4" data-h="7" style="overflow:hidden"><img class="f" src="img/l6c.jpg" alt="Firma de convenio en San Esteban" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><div class="gradb" style="height:230px"></div><div class="w" style="position:absolute;left:32px;right:32px;bottom:32px"><div style="font-size:40px;font-weight:600;letter-spacing:-0.02em;line-height:1.2">Incidencia</div></div></div>
+</section>
+
+<!-- 7. Frase: mitad foto, mitad color con grano -->
+<section class="s" id="s7">
+  <img class="f" src="img/l7.jpg" alt="Inauguración con niños" style="left:0;top:0;width:580px;height:720px">
+  <canvas id="c7" style="position:absolute;left:580px;top:0;width:700px;height:720px"></canvas>
+  <div class="g mid w" data-c="6" data-r="1" data-w="6" data-h="6"><div style="font-size:50px;line-height:1.22;font-weight:300">“Mejorar la democracia a través de una <b>nueva gobernanza</b> en los territorios”</div></div>
+  <div class="g end" data-c="6" data-r="7" data-w="6" data-h="1"><img src="img/logo-blanco-v2.svg" alt="Huella Local" style="height:20px;width:auto;align-self:flex-start"></div>
+</section>
+
+<!-- 8. Proyectos según zona: cuatro fotos de ancho proporcional a la cantidad -->
+<section class="s" id="s8">
+  <div class="fa"></div>
+  <div class="g" data-c="0" data-r="0" data-w="7" data-h="2"><div class="t">Proyectos según zona</div></div>
+  <div class="g" data-c="8" data-r="0" data-w="4" data-h="2" style="flex-direction:row;align-items:flex-start;justify-content:flex-end;gap:18px"><div class="num" style="font-size:78px;color:var(--naranja)">407</div><div style="font-size:16px;line-height:1.35;padding-top:6px">Total<br>iniciativas</div></div>
+  <div class="g" data-c="0" data-r="1" data-w="12" data-h="7" style="flex-direction:row;gap:6px;top:200px;height:468px">
+    <div style="position:relative;flex:47"><img class="f" src="img/l8a.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%"><div class="gradb" style="height:200px"></div><div class="w" style="position:absolute;left:24px;bottom:24px"><div class="num" style="font-size:62px">47</div><div style="font-size:16px;margin-top:6px;font-weight:500">Norte</div></div></div><div style="position:relative;flex:110"><img class="f" src="img/l8b.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%"><div class="gradb" style="height:200px"></div><div class="w" style="position:absolute;left:24px;bottom:24px"><div class="num" style="font-size:78px">110</div><div style="font-size:16px;margin-top:6px;font-weight:500">Centro</div></div></div><div style="position:relative;flex:161"><img class="f" src="img/l8c.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%"><div class="gradb" style="height:200px"></div><div class="w" style="position:absolute;left:24px;bottom:24px"><div class="num" style="font-size:98px">161</div><div style="font-size:16px;margin-top:6px;font-weight:500">Sur</div></div></div><div style="position:relative;flex:83"><img class="f" src="img/l8d.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%"><div class="gradb" style="height:200px"></div><div class="w" style="position:absolute;left:24px;bottom:24px"><div class="num" style="font-size:62px">83</div><div style="font-size:16px;margin-top:6px;font-weight:500">Austral</div></div></div>
+  </div>
+</section>
+
+<!-- 9. Trabajo permanente con comunidades: foto a sangre y tres líneas con ícono -->
+<section class="s" id="s9">
+  <img class="f" src="img/l9.jpg" alt="Jornada con la comunidad" style="left:0;top:0;width:773px;height:720px">
+  <div class="g" data-c="8" data-r="0" data-w="4" data-h="2"><div class="t" style="font-size:32px">Trabajo permanente con comunidades</div></div>
+  <div class="g" data-c="8" data-r="2" data-w="4" data-h="5"><div style="flex:1;border-top:1px solid var(--line);display:flex;align-items:center;gap:22px"><span class="ms" style="color:var(--naranja);font-size:56px">groups</span><span style="font-size:26px;font-weight:500;line-height:1.2">Mesas de Convergencia</span></div><div style="flex:1;border-top:1px solid var(--line);display:flex;align-items:center;gap:22px"><span class="ms" style="color:var(--naranja);font-size:56px">fact_check</span><span style="font-size:26px;font-weight:500;line-height:1.2">Diagnósticos participativos</span></div><div style="flex:1;border-top:1px solid var(--line);display:flex;align-items:center;gap:22px"><span class="ms" style="color:var(--naranja);font-size:56px">draw</span><span style="font-size:26px;font-weight:500;line-height:1.2">Diseños participativos</span></div></div>
+  <div class="g fol" data-c="8" data-r="7" data-w="4" data-h="1"><img src="img/logo-color-v2.svg" alt="Huella Local"><span>Gobernanza · 15</span></div>
+</section>
+
+<!-- 10. Planificación territorial: foto a sangre con tres cifras al pie -->
+<section class="s" id="s10">
+  <img class="f" src="img/l10.jpg" alt="Plaza de Mejillones vista desde el aire" style="inset:0;width:100%;height:100%">
+  <div class="gradb" style="height:620px;background:linear-gradient(to top,rgba(122,128,163,.96) 0%,rgba(122,128,163,.9) 42%,rgba(122,128,163,0) 100%)"></div>
+  <div class="g end w" data-c="0" data-r="3" data-w="12" data-h="2"><div class="t" style="font-size:40px">Planificación territorial</div></div>
+  <div class="g w" data-c="0" data-r="5" data-w="4" data-h="3"><div style="border-top:1px solid #fff;padding-top:14px"><div class="num" style="font-size:78px">30</div><div style="font-size:16px;margin-top:10px">Diagnósticos territoriales</div></div></div>
+  <div class="g w" data-c="4" data-r="5" data-w="4" data-h="3"><div style="border-top:1px solid #fff;padding-top:14px"><div class="num" style="font-size:78px">2</div><div style="font-size:16px;margin-top:10px">Planes maestros de desarrollo local</div></div></div>
+  <div class="g w" data-c="8" data-r="5" data-w="4" data-h="3"><div style="border-top:1px solid #fff;padding-top:14px"><div class="num" style="font-size:78px">1</div><div style="font-size:16px;margin-top:10px">Plan para la gestión de riesgos de desastres</div></div></div>
+</section>
+
+<!-- 11. Programas: tres columnas con ícono y cifra -->
+<section class="s" id="s11" style="background:var(--gris)">
+  <div class="fa"></div><div class="fn"></div>
+  <div class="g" data-c="0" data-r="0" data-w="9" data-h="1"><div class="t">Programas</div></div>
+  <div class="g" data-c="0" data-r="1" data-w="4" data-h="6"><div class="fl" style="border-top:2px solid var(--azul);padding-top:20px"><span class="ms" style="color:var(--azul);font-size:68px">water_drop</span><div class="num" style="font-size:238px;color:var(--naranja);margin-top:28px">3</div><div style="font-size:26px;line-height:1.3;margin-top:22px;padding-right:24px">Transferencia y asistencia técnica para comités de APR</div></div></div>
+  <div class="g" data-c="4" data-r="1" data-w="4" data-h="6"><div class="fl" style="border-top:2px solid var(--azul);padding-top:20px"><span class="ms" style="color:var(--azul);font-size:68px">park</span><div class="num" style="font-size:238px;color:var(--naranja);margin-top:28px">7</div><div style="font-size:26px;line-height:1.3;margin-top:22px;padding-right:24px">Gobernanza ambiental local</div></div></div>
+  <div class="g" data-c="8" data-r="1" data-w="4" data-h="6"><div class="fl" style="border-top:2px solid var(--azul);padding-top:20px"><span class="ms" style="color:var(--azul);font-size:68px">diversity_3</span><div class="num" style="font-size:238px;color:var(--naranja);margin-top:28px">2</div><div style="font-size:26px;line-height:1.3;margin-top:22px">Desarrollo organizacional</div></div></div>
+  <div class="g fol" data-c="0" data-r="7" data-w="12" data-h="1"><img src="img/logo-color-v2.svg" alt="Huella Local"><span>Desarrollo territorial · 26</span></div>
+</section>
+
+<!-- 12. Reconocimiento: foto a sangre y texto -->
+<section class="s" id="s12">
+  <img class="f" src="img/l12.jpg" alt="Gonzalo Vial con Michael Bloomberg" style="left:0;top:0;width:580px;height:720px">
+  <div class="g" data-c="6" data-r="0" data-w="6" data-h="1"><div style="font-size:16px;font-weight:500;color:var(--naranja)">Bloomberg New Economy Catalysts 2024</div></div>
+  <div class="g" data-c="6" data-r="1" data-w="6" data-h="3"><div class="t" style="font-size:50px;line-height:1.2">Huella Local premiada por Bloomberg</div></div>
+  <div class="g" data-c="6" data-r="4" data-w="5" data-h="3"><div class="fl" style="border-top:2px solid var(--naranja);padding-top:18px;font-size:20px;line-height:1.5;font-weight:400">Primera organización chilena en ser reconocida por Bloomberg New Economy Catalysts, reconocimiento internacional para quienes impulsan cambios significativos en el mundo.</div></div>
+  <div class="g fol" data-c="6" data-r="7" data-w="6" data-h="1"><img src="img/logo-color-v2.svg" alt="Huella Local"><span>Mr. Michael Bloomberg - Gonzalo Vial L. · São Paulo, octubre 2024</span></div>
+</section>
+
+<script>
+var MX=72,MY=52,COLS=12,ROWS=8,GUT=24,SW=1280,SH=720,CW=(SW-2*MX-(COLS-1)*GUT)/COLS,RH=(SH-2*MY-(ROWS-1)*GUT)/ROWS;
+var X=function(c){return MX+c*(CW+GUT)},W=function(n){return n*CW+(n-1)*GUT},Y=function(r){return MY+r*(RH+GUT)},H=function(n){return n*RH+(n-1)*GUT};
+document.querySelectorAll('.g').forEach(function(e){var c=+e.dataset.c,r=+e.dataset.r,w=+e.dataset.w,h=+e.dataset.h;
+  e.style.left=X(c)+'px';e.style.top=Y(r)+'px';e.style.width=W(w)+'px';e.style.height=H(h)+'px'});
+/* 5: etapas */
+var ST=[['explore','Aproximación territorial','Vinculación con la comunidad para identificar necesidades concretas.'],['handshake','Articulación público-privada','Alianzas en Mesas de Convergencia que suman al municipio y a las empresas.'],['draw','Diseño participativo','Vecinos y organizaciones diseñan con nosotros. El Kit de Diálogo Territorial reúne las herramientas.'],['assignment','Tramitación activa','Sostenemos el proyecto desde que ingresa al sistema de inversión pública hasta su aprobación.'],['construction','Ejecución','Obras de infraestructura y equipamiento, con transparencia en el uso de recursos.']];
+document.getElementById('steps').innerHTML=ST.map(function(s,i){return '<div style="flex:1;border-top:1px solid #D1D3DC;display:flex;gap:20px;align-items:flex-start;padding-top:12px"><span style="font-size:32px;font-weight:300;color:#7A80A3;width:26px;line-height:1">'+(i+1)+'</span><span class="ms" style="color:#E28757;font-size:34px">'+s[0]+'</span><div><div style="font-size:16px;font-weight:600">'+s[1]+'</div><div style="font-size:16px;line-height:1.4;margin-top:3px;color:#4D4E56;max-width:470px">'+s[2]+'</div></div></div>'}).join('');
+/* 7: color con grano */
+(function(){var cv=document.getElementById('c7');cv.width=1280;cv.height=1440;var c=cv.getContext('2d');c.fillStyle='#7A80A3';c.fillRect(0,0,1280,1440);
+  var n=document.createElement('canvas');n.width=n.height=256;var nc=n.getContext('2d'),dd=nc.createImageData(256,256),s=7;
+  for(var i=0;i<dd.data.length;i+=4){s=(s*16807)%2147483647;var v=s%256;dd.data[i]=dd.data[i+1]=dd.data[i+2]=v;dd.data[i+3]=255}nc.putImageData(dd,0,0);
+  c.globalCompositeOperation='overlay';c.globalAlpha=.12;c.fillStyle=c.createPattern(n,'repeat');c.fillRect(0,0,1280,1440)})();
+
+/* 2: mesh con base naranja, azul y carbón; la foto en grises encima, multiplicada al 60 % */
+(function(){var cv=document.getElementById('c2');cv.width=2560;cv.height=1440;var c=cv.getContext('2d'),B=1440,AZ='#7A80A3',NA='#E28757',CA='#4D4E56';
+  c.fillStyle=NA;c.fillRect(0,0,2560,1440);c.save();c.filter='blur('+Math.round(.1*B)+'px)';
+  [[CA,0,1,.50],[CA,.40,1.14,.34],[AZ,.02,.02,.46],[AZ,.34,.24,.30],[AZ,.98,.02,.24],[NA,.70,.62,.36],[NA,.96,.80,.30]].forEach(function(m){c.beginPath();c.arc(m[1]*2560,m[2]*1440,m[3]*B,0,6.2832);c.fillStyle=m[0];c.fill()});c.restore();
+  var n=document.createElement('canvas');n.width=n.height=256;var nc=n.getContext('2d'),dd=nc.createImageData(256,256),q=7;
+  for(var i=0;i<dd.data.length;i+=4){q=(q*16807)%2147483647;var v=q%256;dd.data[i]=dd.data[i+1]=dd.data[i+2]=v;dd.data[i+3]=255}nc.putImageData(dd,0,0);
+  c.globalCompositeOperation='overlay';c.globalAlpha=.12;c.fillStyle=c.createPattern(n,'repeat');c.fillRect(0,0,2560,1440)})();
+
+/* grilla visible con ?grid */
+if(location.search.indexOf('grid')>-1){document.querySelectorAll('.s').forEach(function(sec){
+  var ns='http://www.w3.org/2000/svg',v=document.createElementNS(ns,'svg');v.setAttribute('viewBox','0 0 1280 720');v.setAttribute('style','position:absolute;left:0;top:0;width:1280px;height:720px;pointer-events:none;z-index:50');
+  function r(a){var e=document.createElementNS(ns,'rect');for(var k in a)e.setAttribute(k,a[k]);v.appendChild(e)}
+  for(var c=0;c<COLS;c++)r({x:X(c),y:0,width:CW,height:720,fill:'#fff','fill-opacity':.22});
+  for(var q=0;q<ROWS;q++)r({x:0,y:Y(q),width:1280,height:RH,fill:'none',stroke:'#fff','stroke-opacity':.8,'stroke-dasharray':'3 3'});
+  r({x:MX,y:MY,width:SW-2*MX,height:SH-2*MY,fill:'none',stroke:'#E28757','stroke-width':1.6});
+  sec.appendChild(v)})}
+</script>
+</body>
+</html>

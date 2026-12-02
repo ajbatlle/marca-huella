@@ -13,12 +13,12 @@
 
   /* Verde (greens) — brand mark, sustainability */
   --hl-verde-mint: #8DC899;    /* mint green — official "huella" */
-  --hl-verde-moss: #78AA6D;    /* moss green — logo secondary */
+  --hl-verde-moss: #78AA6D;    /* moss green — solo dentro del logo, no es de la paleta */
 
-  /* Periwinkle (lavender blue) — social-post frame stripes, pills, duotone */
+  /* Periwinkle — fuera de la paleta de 7 colores; por revisar (marcos de posts antiguos) */
   --hl-periwinkle: #8488BC;
 
-  /* Amarillo (golden yellow) */
+  /* Amarillo (golden yellow) — séptimo color de la paleta */
   --hl-amarillo-500: #FECC52;  /* golden yellow */
 
   /* Carbón (charcoal) */

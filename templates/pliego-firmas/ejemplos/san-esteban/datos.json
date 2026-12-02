@@ -1,0 +1,45 @@
+{
+  "id": "san-esteban",
+  "titulo": "Convenio de colaboración",
+  "parrafos": [
+    {
+      "texto": "Esta alianza estratégica tiene como objetivo apoyar técnicamente al municipio en el diseño de proyectos de infraestructura y equipamiento de alto impacto social, permitiendo que accedan a financiamiento público y se transformen en obras que mejoren la calidad de vida de vecinos y vecinas de la comuna."
+    }
+  ],
+  "ilustracion": "ilustracion-san-esteban.png",
+  "encabezado": [
+    {
+      "archivo": "logos/san-esteban-municipalidad.png",
+      "alto": 135
+    }
+  ],
+  "pie": [
+    {
+      "archivo": "logos/colbun.png",
+      "alto": 60
+    },
+    {
+      "archivo": "../../assets/huella-local.svg",
+      "alto": 60.6
+    }
+  ],
+  "firmas": [
+    {
+      "nombre": "Christian Ortega Villagras",
+      "cargo": "Alcalde",
+      "entidad": "Ilustre Municipalidad de San Esteban"
+    },
+    {
+      "nombre": "Abraham Bravo Pulido",
+      "cargo": "Subgerente de Comunidades",
+      "entidad": "Colbún"
+    },
+    {
+      "nombre": "Gonzalo Vial Luarte",
+      "cargo": "Director Ejecutivo",
+      "entidad": "Fundación Huella Local"
+    }
+  ],
+  "mesa": "logos/mesa-ejemplo.png",
+  "firmas_modo": "medio"
+}
